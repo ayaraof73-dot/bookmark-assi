@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Pacifico&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <div class="container m-auto vh-100">
+        <header class="   text-center m-auto position-relative ">
+            <h1 class=" position-relative z-3">Bookmarker</h1>
+            <div class="background   position-absolute  ">
+            </div>
+
+        </header>
+        <div class="bookmarkbody d-flex flex-column justify-content-center align-items-center gap-1 pt-4  mt-5">
+            <h2><i class="fa-solid fa-bookmark"></i> Bookmark your favorite sites <i class="fa-solid fa-bookmark"></i>
+            </h2>
+            <div class="mb-3 w-100 ">
+                <label for="sitename" class="form-label fw-bold  "><i class="fa-solid fa-book-bookmark me-2"></i>Site
+                    Name</label>
+                <input oninput="validationofinputs(this)" type="text" class="form-control  " id="sitename"
+                    placeholder="bookmark name">
+                <div class="alert alert-danger d-none " role="alert">
+                    should start with capital letter
+                </div>
+            </div>
+            <div class="mb-3 w-100 ">
+                <label for="siteurl" class="form-label fw-bold "><i class="fa-solid fa-link me-2"></i>Site URL</label>
+                <input oninput="validationofinputs(this)" type="url" class="form-control " id="siteurl"
+                    placeholder="website url">
+                <div class="alert alert-danger d-none" role="alert">
+                    should start with https or http !
+                </div>
+            </div>
+            <button type="button " onclick="addbookmark()" disabled id="addbtn"
+                class="  btn px-5 btn-danger text-white ">submit</button>
+        </div>
+
+
+
+        <table class="table mt-5 text-center">
+            <thead>
+                <tr>
+                    <th scope="col">index</th>
+                    <th scope="col">Website Name</th>
+                    <th scope="col">Visit</th>
+                    <th scope="col">Delete</th>
+                </tr>
+            </thead>
+            <tbody id="tbody">
+
+
+            </tbody>
+        </table>
+
+
+    </div>
+
+
+
+
+
+    <script src="./js/index.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
